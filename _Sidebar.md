@@ -14,7 +14,7 @@
 
 ### 🆘 Soporte y Comunidad
 * [[❓ Preguntas Frecuentes|FAQ]]
-* [💬 Grupo de Telegram](https://t.me/TuEnlaceAqui)
+* [💬 Grupo de Telegram](https://t.me/)
 * [💻 Código Fuente](https://github.com/elmendezz/android_device_motorola_pettyl-rom)
 
 ---
